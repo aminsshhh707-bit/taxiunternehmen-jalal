@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Taxiunternehmen Jalal - Lübeck</title>
+  <style>
+    :root{
+      --taxi-yellow: #FFD700;
+      --taxi-black: #000000;
+      --bg: #ffffff;
+      --card-bg: #f8f8f8;
+    }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif; background-color: var(--bg); color: #111; -webkit-font-smoothing:antialiased; }
+    header { background-color: var(--taxi-black); color: var(--taxi-yellow); text-align: center; padding: 2rem 1rem; }
+    header h1 { margin: 0; font-size: 1.8rem; letter-spacing: 0.5px; }
+    header p { margin: 0.3rem 0 0; opacity: 0.95; }
+
+    nav { background-color: var(--taxi-yellow); display: flex; justify-content: center; gap: 1rem; padding: 0.6rem 0; position: sticky; top: 0; z-index: 10; }
+    nav a { color: var(--taxi-black); text-decoration: none; font-weight: 700; padding: 0.3rem 0.6rem; }
+    nav a:hover { text-decoration: underline; }
+
+    main { max-width: 1000px; margin: 1.5rem auto; padding: 0 1rem; }
+
+    section { padding: 1.1rem 0; }
+    h2 { color: var(--taxi-black); border-bottom: 4px solid var(--taxi-yellow); display: inline-block; padding-bottom: 0.4rem; margin: 0 0 0.8rem 0; font-size: 1.2rem; }
+    p.lead { margin: 0.5rem 0 0; color: #222; }
+
+    .services { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 1rem; }
+    .service { background: var(--card-bg); border: 2px solid var(--taxi-yellow); border-radius: 10px; flex: 1 1 260px; padding: 1rem; text-align: center; box-shadow: 0 2px 6px rgba(0,0,0,0.06); }
+    .service h3 { margin: 0 0 0.5rem 0; }
+
+    .contact-grid { display: grid; grid-template-columns: 1fr 320px; gap: 1rem; align-items: start; }
+    .contact-card { background: var(--taxi-black); color: var(--taxi-yellow); padding: 1rem; border-radius: 10px; }
+    .contact-card a { color: var(--taxi-yellow); font-weight: 700; text-decoration: none; display:inline-block; margin-top:0.5rem; }
+    .contact-card a.whatsapp { display:flex; align-items:center; gap:0.5rem; }
+
+    form.card { background:#fff; padding:1rem; border-radius:10px; box-shadow:0 2px 8px rgba(0,0,0,0.05); }
+    input, textarea { width:100%; padding:0.7rem; border-radius:6px; border:1px solid #ddd; margin:0.5rem 0; font-size:0.95rem; }
+    button { background:var(--taxi-yellow); color:var(--taxi-black); border:none; padding:0.7rem 1rem; border-radius:6px; font-weight:700; cursor:pointer; }
+    button:hover { filter:brightness(0.95); }
+
+    footer { background: var(--taxi-black); color: var(--taxi-yellow); text-align: center; padding: 1rem; margin-top:1.5rem; border-top:4px solid var(--taxi-yellow); }
+
+    /* Responsive */
+    @media (max-width:880px){
+      .contact-grid { grid-template-columns: 1fr; }
+      nav { gap:0.6rem; padding:0.5rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Taxiunternehmen Jalal</h1>
+    <p>Lübeck – Ihr zuverlässiger Taxi-Service</p>
+  </header>
+
+  <nav>
+    <a href="#about">Über uns</a>
+    <a href="#services">Leistungen</a>
+    <a href="#contact">Kontakt</a>
+    <a href="#location">Standort</a>
+  </nav>
+
+  <main>
+    <section id="about">
+      <h2>Über uns</h2>
+      <p class="lead"><strong>Taxiunternehmen Jalal</strong> in Lübeck steht für Pünktlichkeit, Sicherheit und Komfort. Wir bedienen Kurzstrecken, Kurierfahrten, Flughafentransfers und Fernfahrten deutschlandweit. Unser professionelles Team fährt Sie zuverlässig ans Ziel.</p>
+    </section>
+
+    <section id="services">
+      <h2>Unsere Leistungen</h2>
+      <div class="services">
+        <div class="service">
+          <h3>Kurierfahrt</h3>
+          <p>Schnelle und sichere Zustellung von Dokumenten und kleinen Paketen innerhalb Lübecks und Umgebung.</p>
+        </div>
+        <div class="service">
+          <h3>Flughafentransport</h3>
+          <p>Bequeme und pünktliche Transfers zu und von allen Flughäfen — Abholung oder Bringservice.</p>
+        </div>
+        <div class="service">
+          <h3>Fernfahren</h3>
+          <p>Komfortable Langstreckenfahrten deutschlandweit mit fairen Preisen und erfahrenen Fahrern.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Kontakt</h2>
+      <div class="contact-grid">
+        <div>
+          <div class="contact-card">
+            <p><strong>Telefon:</strong></p>
+            <p style="font-size:1.05rem; margin:0.2rem 0;">0176 4718 8206</p>
+            <p style="margin-top:0.6rem;"><strong>WhatsApp:</strong></p>
+            <p style="margin:0.2rem 0;"><a class="whatsapp" href="https://wa.me/4917647188206" target="_blank" rel="noopener noreferrer">👉 Chat via WhatsApp</a></p>
+            <p style="margin-top:0.6rem;">Einsatzgebiet: Lübeck — Kurierfahrt • Flughafentransport • Fernfahren</p>
+          </div>
+
+          <div style="margin-top:0.8rem; font-size:0.9rem; color:#333;">
+            <p><strong>Hinweis:</strong> Für Reservierungen bitte Telefonnummer anrufen oder per WhatsApp Nachricht mit Abholort und Wunschzeit.</p>
+          </div>
+        </div>
+
+        <div>
+          <form class="card" onsubmit="event.preventDefault(); alert('Danke — Ihre Nachricht wurde gesendet (Demo).');">
+            <label for="name">Ihr Name</label>
+            <input id="name" name="name" type="text" placeholder="Max Mustermann" required>
+            <label for="email">Ihre E‑Mail</label>
+            <input id="email" name="email" type="email" placeholder="name@example.de" required>
+            <label for="message">Nachricht</label>
+            <textarea id="message" name="message" rows="4" placeholder="Abholort, gewünschte Zeit, besondere Hinweise..."></textarea>
+            <button type="submit">Nachricht senden</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section id="location">
+      <h2>Standort</h2>
+      <p>Wir sind in Lübeck und bedienen die ganze Region. Hier ein grober Standort für Anfahrt und Orientierung:</p>
+      <iframe src="https://www.google.com/maps?q=Lübeck&output=embed" width="100%" height="340" style="border:0; border-radius:8px;"></iframe>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Taxiunternehmen Jalal — Lübeck | Alle Rechte vorbehalten</p>
+  </footer>
+</body>
+</html>
